@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm a third-year PhD candidate in Electrical Engineering at the University of Michigan, Ann Arbor, supervised by [Prof. Vladimir Dvorkin](https://web.eecs.umich.edu/~dvorkin/). My major research interest is power system optimization and control, with a focus on using differential privacy to release sensitive power system datasets. 
+I'm a third-year PhD candidate in Electrical Engineering at the University of Michigan, Ann Arbor, supervised by [Prof. Vladimir Dvorkin](https://web.eecs.umich.edu/~dvorkin/). My major research interest is in the intersection of power system optimization, control and differential privacy. Specifically, I aim to enable trustworthy energy systems through privacy-preserving data sharing, modeling and control. If you are interested in related topics, I'd be more than glad to talk more.
 
 Before joining the University of Michigan, I received my M.Sc. degree in Electrical Engineering at Huazhong University of Science and Technology in 2024, and my B.Eng degree in Electrical Engineering at North China Electric Power University in 2021.
 
